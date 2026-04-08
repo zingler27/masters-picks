@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --masters-green: #006747;
+  --masters-green-dark: #004d35;
+  --masters-gold: #ffcd00;
+  --masters-cream: #f5f0e6;
+  --masters-pink: #ffb7c5;
+}
+
+body {
+  background: linear-gradient(
+    165deg,
+    var(--masters-green-dark) 0%,
+    var(--masters-green) 45%,
+    #0a3d2e 100%
+  );
+  color: var(--masters-cream);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.45);
+  }
+}
